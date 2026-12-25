@@ -11,6 +11,7 @@
 - 确定项目名称 Shurangama Journey（楞严之旅）和以互动讲法情境学习《楞严经》的[项目方向](DECISIONS.md)。
 - 将两段 Dot 讨论整理为[学习需求](REQUIREMENTS.md)和[互动构想](IDEAS.md)，区分发起人的目标与 Dot 的建议。
 - 整理[待讨论问题](QUESTIONS.md)，建立跨会话的协作约定和进度记录。
+- 在仓库首页补充[三句常用沟通示例](README.md#怎样和-codex-沟通)，说明如何接续项目、自由讨论和归档成果。
 
 ## 尚未确定
 
