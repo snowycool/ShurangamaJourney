@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#143a39">
+<title>缘起 · 初识楞严 ｜ 楞严之旅</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="cover">
+<div id="backdrop"><div id="pond"></div><div id="hall"></div><div id="shade"></div></div>
+<canvas id="dust" aria-hidden="true"></canvas>
+<main id="screen">
+<header>
+<button id="brand" aria-label="楞严之旅，返回封面"><svg viewBox="0 0 50 40" aria-hidden="true"><path d="M25 33Q9 18 25 2Q41 18 25 33ZM25 33Q7 33 6 10Q22 13 25 33ZM25 33Q43 33 44 10Q28 13 25 33ZM25 33Q7 38 1 22Q12 21 25 33ZM25 33Q43 38 49 22Q38 21 25 33ZM12 37H38"/></svg>楞严之旅</button>
+<div class="tools">
+<button id="sound" aria-label="背景声" title="背景声" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M3 10v4M7 6v12M12 2v20M17 7v10M21 9v6"/></svg></button>
+<button id="book"><svg viewBox="0 0 24 24"><path d="M2 5Q7 3 12 6Q17 3 22 5V20Q17 18 12 21Q7 18 2 20ZM12 6V21"/></svg>经文</button>
+<button id="contents"><svg viewBox="0 0 24 24"><path d="M2 5H22M2 12H22M2 19H16"/></svg>分幕</button>
+</div>
+</header>
+<div id="flowers"></div>
+<div id="stage" aria-live="polite" tabindex="-1"></div>
+<footer><button id="prev" aria-label="上一步">←　上一步</button><div id="marks"></div><button id="auto" aria-pressed="false">自动播放</button></footer>
+</main>
+<dialog id="panel" aria-labelledby="heading"><button id="close" aria-label="关闭">×</button><h2 id="heading"></h2><div id="info"></div></dialog>
+<audio id="bed" src="assets/bed.mp3" loop preload="auto"></audio>
+<audio id="bell" src="assets/bell.mp3" preload="auto"></audio>
+<script src="lotus.js"></script>
+<script src="story.js"></script>
+<script src="app.js"></script>
+</body></html>
